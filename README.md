@@ -392,6 +392,7 @@ London Apple Admins: https://www.youtube.com/@londonappleadmins<br />
 Mac Admins India: https://www.youtube.com/channel/UCCXssSduB96r1OtRB4ipCVg<br />
 Toronto MacAdmins: https://www.youtube.com/@TorontoMacadmins<br />
 Twin Cities Mac Admins: https://www.youtube.com/@twincitiesmacadmins5763<br />
+University of Utah MacAdmins: https://stream.lib.utah.edu/index.php?c=browse&m=results&q=%22mac+manager%22&cat=&sort=newest<br />
 
 ### Apple & General Tech<br />
 Apple - YouTube: https://www.youtube.com/user/apple<br />
